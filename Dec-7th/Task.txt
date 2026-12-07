@@ -1,0 +1,5 @@
+Task - Create a Document
+1.What is RDBMS?
+Advantages of RDBMS
+What is aa table?
+What is a primarty key and foreign key?
