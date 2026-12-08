@@ -2,6 +2,7 @@
 CREATE DATABASE ShoppingDB;
 GO
 
+    
 --2. Create both tables with appropriate data types.
 --create table customers
 CREATE TABLE Customers(
