@@ -108,5 +108,24 @@ Inserting many records:-
 
 9.LIMIT
 		db.employees.find().sort({salary:-1}).limit(3)
+10.Count
+		db.employees.countDocuments()
+		
+11.Update one record
 
+	db.employees.updateOne(
+	{employeeId:101},{$set:{salary:70000}})
+	
+12.Update Many record
+
+	db.employees.updateMany(
+	{department:"IT"},{$mul:{salary:1.10}})
+
+13.delete one record
+	
+	db.employees.deleteMany({department:"Finance"})
+	
+14.delete many records
+
+db.employees.deleteOne({employeeId:101});
 
