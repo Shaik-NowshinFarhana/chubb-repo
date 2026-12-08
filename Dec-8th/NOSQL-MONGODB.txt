@@ -85,4 +85,12 @@ Inserting many records:-
 
 		db.employees.findOne({employeeId:103})
 		db.employees.find({department:"IT"})
+ 3.Get the employees whose salary greater than 60000.
+
+		db.employees.find({salary:{$gt:60000}})
+4.Get the employees whose salary 45000<= e<=75000
+
+		db.employees.find({salary:{$gte:45000,$lte:75000}).
+		
+
 
