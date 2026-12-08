@@ -1,4 +1,4 @@
-Query
+Queries--------
 1.Create---- Insert a new product with all the required fields and at least two features.
 
 		db.products.insertMany({productId: 111,
