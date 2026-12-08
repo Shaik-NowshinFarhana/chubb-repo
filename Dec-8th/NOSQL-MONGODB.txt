@@ -81,3 +81,8 @@ Inserting many records:-
 1.SELECT STATEMENT IN NOSQL:-
 		
 		db.employees.find()
+2.WHERE
+
+		db.employees.findOne({employeeId:103})
+		db.employees.find({department:"IT"})
+
