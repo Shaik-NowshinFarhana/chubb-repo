@@ -79,31 +79,34 @@ Inserting many records:-
 		])
 
 1.SELECT STATEMENT IN NOSQL:-
-		
 		db.employees.find()
-2.WHERE
 
+2.WHERE
 		db.employees.findOne({employeeId:103})
 		db.employees.find({department:"IT"})
+
  3.Get the employees whose salary greater than 60000.
-
 		db.employees.find({salary:{$gt:60000}})
-4.Get the employees whose salary 45000<= e<=75000
 
+4.Get the employees whose salary 45000<= e<=75000
 		db.employees.find({salary:{$gte:45000,$lte:75000}).
 
 5.Get the employees whose department=it && city =Hyderabad===> AND===','
-		
 		db.employees.find({department:"IT",city:"Hyderabad"})
 
 6.Get Employees whose department is either IT or Finanace
-
 		db.employees.find({$or:[
 		{department:"IT",
 		department:"Finance"}
 ]})		
 
 7.ONLY SPECIFIC FIELDS
-	
 	db.employees.find({},{name:1,salary:1,_id:0})
+
+8.SORTING
+	DESC--db.employees.find().sort({salary:-1})
+
+9.LIMIT
+		db.employees.find().sort({salary:-1}).limit(3)
+
 
