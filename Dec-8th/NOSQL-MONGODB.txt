@@ -95,6 +95,12 @@ Inserting many records:-
 5.Get the employees whose department=it && city =Hyderabad===> AND===','
 		
 		db.employees.find({department:"IT",city:"Hyderabad"})
-		
+
+6.Get Employees whose department is either IT or Finanace
+
+		db.employees.find({$or:[
+		{department:"IT",
+		department:"Finance"}
+]})		
 
 
