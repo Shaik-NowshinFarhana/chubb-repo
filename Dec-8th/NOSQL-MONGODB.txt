@@ -77,3 +77,7 @@ Inserting many records:-
 		        skills: ["Recruitment", "Communication"]
 		    }
 		])
+
+1.SELECT STATEMENT IN NOSQL:-
+		
+		db.employees.find()
