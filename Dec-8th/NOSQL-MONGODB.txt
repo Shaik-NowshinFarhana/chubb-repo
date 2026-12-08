@@ -103,4 +103,7 @@ Inserting many records:-
 		department:"Finance"}
 ]})		
 
+7.ONLY SPECIFIC FIELDS
+	
+	db.employees.find({},{name:1,salary:1,_id:0})
 
