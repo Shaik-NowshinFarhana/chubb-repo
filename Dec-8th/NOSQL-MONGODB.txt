@@ -91,6 +91,10 @@ Inserting many records:-
 4.Get the employees whose salary 45000<= e<=75000
 
 		db.employees.find({salary:{$gte:45000,$lte:75000}).
+
+5.Get the employees whose department=it && city =Hyderabad===> AND===','
+		
+		db.employees.find({department:"IT",city:"Hyderabad"})
 		
 
 
