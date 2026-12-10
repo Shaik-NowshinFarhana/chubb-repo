@@ -2,134 +2,116 @@
                         DAILY TRAINING & SESSION SUMMARY
 ================================================================================
 
-Date        : December 10, 2026
-Environment : Visual Studio Code (VS Code)
-Focus Areas : Software Engineering Methodologies, SOLID Principles,
-              Design Patterns, and AI Agent Workflows
+  Date        : December 10, 2026
+  Environment : Visual Studio Code (VS Code)
+  Focus Areas : Software Methodologies, SOLID Principles, Design Patterns,
+                and AI Agent Workflows
 
 --------------------------------------------------------------------------------
-TABLE OF CONTENTS
+  CONTENTS
 --------------------------------------------------------------------------------
-  1. Forenoon Session  :
-       - Software Development & Agile Foundations
-       - SOLID Design Principles
-  2. Afternoon Session :
-       - Software Design Patterns
-       - Open Agents Working & Hands-On in VS Code
-  3. Key Takeaways & Next Steps
+  1. Forenoon Session  : Software Development & Agile Foundations
+                         SOLID Design Principles
+  2. Afternoon Session : Software Design Patterns
+                         Open Agents Working & Hands-On in VS Code
+  3. Key Takeaways
 
 ================================================================================
-1. FORENOON SESSION: SOFTWARE DEVELOPMENT & AGILE FOUNDATIONS
+  1. FORENOON SESSION
 ================================================================================
 
-  [1.1] Software Development Life Cycle (SDLC)
-        A structured framework defining the end-to-end process of building,
-        deploying, and maintaining reliable software systems.
-        - Core Phases: Requirement Analysis -> System Design -> Implementation ->
-                       Testing -> Deployment -> Maintenance.
+  1.1 Software Development & Agile Foundations
+  ------------------------------------------------------------------------------
+  * SDLC (Software Development Life Cycle)
+    A structured framework defining the end-to-end process of building,
+    deploying, and maintaining reliable software systems.
+    Phases: Requirement Analysis -> Design -> Implementation -> Testing ->
+            Deployment -> Maintenance.
 
-  [1.2] Agile Methodology
-        An iterative and incremental approach to software delivery focused on
-        flexibility, customer collaboration, and rapid feedback cycles.
-        - Emphasizes working software over comprehensive documentation and
-          adapting to changing requirements throughout development.
+  * Agile Methodology
+    An iterative and incremental approach to software delivery focused on
+    flexibility, customer collaboration, and rapid feedback cycles.
 
-  [1.3] Scrum Framework
-        A lightweight Agile framework used to manage complex product delivery
-        through fixed-length iterations called Sprints (typically 1-4 weeks).
-        - Key Roles     : Product Owner, Scrum Master, Development Team.
-        - Key Artifacts : Product Backlog, Sprint Backlog, Product Increment.
-        - Key Ceremonies: Sprint Planning, Daily Scrum, Sprint Review,
-                          Sprint Retrospective.
+  * Scrum Framework
+    A lightweight Agile framework managing product delivery through fixed-length
+    Sprints (1-4 weeks).
+    - Roles      : Product Owner, Scrum Master, Development Team
+    - Artifacts  : Product Backlog, Sprint Backlog, Product Increment
+    - Ceremonies : Sprint Planning, Daily Scrum, Sprint Review, Retrospective
 
-  [1.4] Daily Standup Calls
-        A time-boxed (15-minute) daily synchronization meeting for the team to
-        inspect progress toward the Sprint Goal and adapt plans.
-        - Three Core Questions:
-          1. What did I accomplish yesterday?
-          2. What will I work on today?
-          3. Are there any blockers or impediments in my way?
+  * Daily Standup Calls
+    A 15-minute daily sync to inspect progress toward the Sprint Goal.
+    - What did I accomplish yesterday?
+    - What will I work on today?
+    - Are there any blockers in my way?
 
-================================================================================
-2. FORENOON SESSION: SOLID DESIGN PRINCIPLES
-================================================================================
 
-  Foundational object-oriented design guidelines aimed at making codebases
-  more modular, maintainable, scalable, and easy to test.
+  1.2 SOLID Design Principles
+  ------------------------------------------------------------------------------
+  Foundational object-oriented guidelines for clean, modular, scalable code.
 
-  +---+-----------------------------------+------------------------------------+
+  [S] Single Responsibility Principle (SRP)
+      A class should have one, and only one, reason to change.
 
-  |   | Principle                         | Core Objective                     |
-  +---+-----------------------------------+------------------------------------+
+  [O] Open/Closed Principle (OCP)
+      Software entities should be open for extension, closed for modification.
 
-  | S | Single Responsibility Principle   | A class should have one, and only  |
-  |   | (SRP)                             | one, reason to change.             |
-  +---+-----------------------------------+------------------------------------+
+  [L] Liskov Substitution Principle (LSP)
+      Subtypes must be substitutable for their base types without breaking logic.
 
-  | O | Open/Closed Principle             | Entities should be open for        |
-  |   | (OCP)                             | extension, closed for modification.|
-  +---+-----------------------------------+------------------------------------+
+  [I] Interface Segregation Principle (ISP)
+      Clients should not be forced to depend on interfaces they do not use.
 
-  | L | Liskov Substitution Principle     | Subtypes must be substitutable for |
-  |   | (LSP)                             | their base types without breaking. |
-  +---+-----------------------------------+------------------------------------+
-
-  | I | Interface Segregation Principle   | Clients should not be forced to    |
-  |   | (ISP)                             | depend on unused interfaces.       |
-  +---+-----------------------------------+------------------------------------+
-
-  | D | Dependency Inversion Principle    | Depend on abstractions, not on     |
-  |   | (DIP)                             | concrete implementations.          |
-  +---+-----------------------------------+------------------------------------+
+  [D] Dependency Inversion Principle (DIP)
+      High-level modules should depend on abstractions, not concrete details.
 
 ================================================================================
-3. AFTERNOON SESSION: SOFTWARE DESIGN PATTERNS
+  2. AFTERNOON SESSION
 ================================================================================
 
-  Reusable, proven architectural solutions to recurring problems in software
-  design, categorized into three primary groups:
+  2.1 Software Design Patterns
+  ------------------------------------------------------------------------------
+  Reusable architectural solutions categorized into three primary groups:
 
-  [3.1] Creational Patterns (Object Creation Mechanisms)
-        - Singleton : Ensures a class has only one global instance.
-        - Factory   : Delegates object instantiation logic to subclasses/methods.
-        - Builder   : Constructs complex objects step-by-step.
+  * Creational Patterns (Object Creation)
+    - Singleton : Ensures a class has only one global instance.
+    - Factory   : Delegates object instantiation logic to subclasses.
+    - Builder   : Constructs complex objects step-by-step.
 
-  [3.2] Structural Patterns (Class & Object Composition)
-        - Adapter   : Bridges incompatible interfaces to work together.
-        - Decorator : Dynamically attaches new behaviors to objects.
-        - Facade    : Provides a simplified interface to a complex subsystem.
+  * Structural Patterns (Class & Object Composition)
+    - Adapter   : Bridges incompatible interfaces to work together.
+    - Decorator : Dynamically attaches new behaviors to objects.
+    - Facade    : Provides a simplified interface to a complex subsystem.
 
-  [3.3] Behavioral Patterns (Object Communication & Responsibility)
-        - Observer  : Notifies dependent objects automatically on state changes.
-        - Strategy  : Encapsulates interchangeable algorithms at runtime.
-        - Command   : Turns requests into standalone objects for queuing/logging.
+  * Behavioral Patterns (Communication & Responsibility)
+    - Observer  : Notifies dependent objects automatically on state changes.
+    - Strategy  : Encapsulates interchangeable algorithms at runtime.
+    - Command   : Turns requests into standalone objects for queuing/logging.
+
+
+  2.2 Open Agents Working & Hands-On in VS Code
+  ------------------------------------------------------------------------------
+  * Understanding Open Agents
+    - Architecture : Autonomous AI agents capable of planning, tool usage,
+                     context retrieval, and iterative code execution.
+    - Workflow     : Prompt -> Task Decomposition -> Tool Invocation ->
+                     Verification & Refinement.
+
+  * Hands-On Lab in VS Code
+    - Workspace Setup  : Configured VS Code environment, extensions, and
+                         project folder structure.
+    - Agent Execution  : Tested agent workflows for code generation, SOLID
+                         refactoring, and automated debugging.
+    - Practical Output : Applied design patterns and clean code standards
+                         directly inside the IDE.
 
 ================================================================================
-4. AFTERNOON SESSION: OPEN AGENTS WORKING & HANDS-ON IN VS CODE
+  3. KEY TAKEAWAYS
 ================================================================================
 
-  [4.1] Understanding Open Agents
-        - Architecture : Autonomous AI agents capable of planning, tool usage,
-                         context retrieval, and iterative code execution.
-        - Workflow     : Prompt/Goal -> Task Decomposition -> Tool Invocation ->
-                         Verification & Refinement.
-
-  [4.2] Hands-On Lab in VS Code
-        - Workspace Setup  : Configured VS Code environment, extensions, and
-                             project directory structure.
-        - Agent Execution  : Tested open agent workflows for code generation,
-                             refactoring against SOLID principles, and debugging.
-        - Practical Output : Applied design patterns and clean code practices
-                             directly within the IDE using agent-assisted tools.
-
-================================================================================
-5. KEY TAKEAWAYS & NEXT STEPS
-================================================================================
-
-  * Combine Agile/Scrum ceremonies with disciplined SDLC practices for
-    predictable, high-quality software delivery.
-  * Apply SOLID principles and Design Patterns early to prevent technical debt.
-  * Leverage Open Agents inside VS Code to accelerate boilerplate creation,
-    code reviews, and refactoring while maintaining architectural standards.
-
+  * Pair Agile/Scrum ceremonies with disciplined SDLC phases for reliable
+    software delivery.
+  * Apply SOLID principles and Design Patterns early to minimize technical debt.
+  * Use Open Agents inside VS Code to speed up coding, reviews, and
+    refactoring while maintaining clean architecture.
 
