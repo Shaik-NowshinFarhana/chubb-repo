@@ -1,6 +1,6 @@
-
+--------------------------------------------------------------------------------
    DAILY TRAINING & SESSION SUMMARY
-
+--------------------------------------------------------------------------------
 
   Date        : December 10, 2026
   Environment : Visual Studio Code (VS Code)
@@ -16,9 +16,9 @@
                          Open Agents Working & Hands-On in VS Code
   3. Key Takeaways
 
-
-  1. FORENOON SESSION
-
+-------------------------------------------------------------------------------
+**  1. FORENOON SESSION**
+----------------------------------------------------------------------------------
   1.1 Software Development & Agile Foundations
   ------------------------------------------------------------------------------
   * SDLC (Software Development Life Cycle)
@@ -64,7 +64,8 @@
   [D] Dependency Inversion Principle (DIP)
       High-level modules should depend on abstractions, not concrete details.
 
-  2. AFTERNOON SESSION
+ ** 2. AFTERNOON SESSION**
+
 
   2.1 Software Design Patterns
   ------------------------------------------------------------------------------
@@ -102,9 +103,8 @@
     - Practical Output : Applied design patterns and clean code standards
                          directly inside the IDE.
 
-
-  3. KEY TAKEAWAYS
-
+**  3. KEY TAKEAWAYS**
+---------------------------------------------------------------------------------
   * Pair Agile/Scrum ceremonies with disciplined SDLC phases for reliable
     software delivery.
   * Apply SOLID principles and Design Patterns early to minimize technical debt.
