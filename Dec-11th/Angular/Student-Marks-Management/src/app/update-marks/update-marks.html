@@ -1,0 +1,46 @@
+<section class="card">
+  <h2>Child Component – Update Marks</h2>
+
+  <div class="subject-row">
+    <span>Mathematics</span>
+    <div class="controls">
+      <button type="button" (click)="adjustMark('math', -1)" aria-label="Decrease Mathematics">
+        &minus;
+      </button>
+      <span class="score">{{ marks().math }}</span>
+      <button type="button" (click)="adjustMark('math', 1)" aria-label="Increase Mathematics">
+        +
+      </button>
+    </div>
+  </div>
+
+  <div class="subject-row">
+    <span>Science</span>
+    <div class="controls">
+      <button type="button" (click)="adjustMark('science', -1)" aria-label="Decrease Science">
+        &minus;
+      </button>
+      <span class="score">{{ marks().science }}</span>
+      <button type="button" (click)="adjustMark('science', 1)" aria-label="Increase Science">
+        +
+      </button>
+    </div>
+  </div>
+
+  <div class="subject-row">
+    <span>English</span>
+    <div class="controls">
+      <button type="button" (click)="adjustMark('english', -1)" aria-label="Decrease English">
+        &minus;
+      </button>
+      <span class="score">{{ marks().english }}</span>
+      <button type="button" (click)="adjustMark('english', 1)" aria-label="Increase English">
+        +
+      </button>
+    </div>
+  </div>
+
+  <button type="button" class="reset-btn" (click)="onReset()">
+    Reset Marks
+  </button>
+</section>

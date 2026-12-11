@@ -1,0 +1,44 @@
+<!-- <p>employee works!</p> -->
+
+
+<!-- <button [disabled]="!employee.employeeId">Click Me</button>
+
+<a [href]="website" target="_blank" rel="noopener">AngularWebsite</a> -->
+
+<!-- Even management of salary can be done using buttons -->
+<!----
+<p>current salary: {{ salary }}</p>
+<button (click)="increaseSalary()">Increase Salary</button>
+<button (click)="decreaseSalary()">Decrease Salary</button>
+<button (click)="resetSalary()">Reset Salary</button> -->
+
+
+<!-- Two way data binding for employee details -->
+
+<h2>Edit employee details</h2>
+
+<label>Employee Name:</label>
+<input type="text"[(ngModel)]="employeeName" />
+<br><br>
+
+<label>Department:</label>
+<input type="text"[(ngModel)]="department" />
+<br><br>
+<label>Designation:</label>
+<input type="text"[(ngModel)]="designation" />
+<br><br>
+
+<label>Experience:</label>
+<input type="number"[(ngModel)]="experience" />
+<br><br>
+
+<label>Salary:</label>
+<input type="number"[(ngModel)]="salary" />
+<br><br>
+<button (click)="updateEmployeeDetails()">Update Employee Details</button>
+<br><br>
+<p>Name:{{employeeName}}</p>
+<p>Department:{{department}}</p>
+<p>Designation:{{designation}}</p>
+<p>Experience:{{experience}}</p>
+<p>Salary:{{salary*12}}</p>

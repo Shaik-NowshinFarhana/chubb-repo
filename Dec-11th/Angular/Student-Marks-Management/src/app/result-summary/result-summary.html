@@ -1,0 +1,25 @@
+<section class="card">
+  <h2>Parent Component – Result Summary</h2>
+
+  <div class="summary-row">
+    <span>Student Name</span>
+    <strong>{{ studentName() }}</strong>
+  </div>
+
+  <div class="summary-row">
+    <span>Total Marks</span>
+    <strong>{{ totalMarks() }} / {{ maxMarks() }}</strong>
+  </div>
+
+  <div class="summary-row">
+    <span>Percentage</span>
+    <strong>{{ percentage().toFixed(2) }}%</strong>
+  </div>
+
+  <div class="summary-row">
+    <span>Result</span>
+    <strong [class.pass]="result() === 'PASS'" [class.fail]="result() === 'FAIL'">
+      {{ result() }}
+    </strong>
+  </div>
+</section>

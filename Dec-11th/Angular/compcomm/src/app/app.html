@@ -1,0 +1,13 @@
+<div>
+  <h2>Employee Details (Parent)</h2>
+  <p>Name: {{ name }}</p>
+  <p>Salary: {{ salary }}</p>
+  <p>Department: {{ department }}</p>
+
+  <app-employee 
+    [employeeName]="name" 
+    [salary]="salary" 
+    [department]="department"
+    (salaryChanged)="updateSalary($event)">
+  </app-employee>
+</div>

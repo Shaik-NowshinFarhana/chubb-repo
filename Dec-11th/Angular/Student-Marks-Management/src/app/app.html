@@ -1,0 +1,23 @@
+<div class="container">
+  <h1>Student Marks Management</h1>
+
+  <app-result-summary
+    [studentName]="studentName()"
+    [totalMarks]="totalMarks()"
+    [maxMarks]="maxMarks"
+    [percentage]="percentage()"
+    [result]="result()"
+  />
+
+  <!-- <div class="flow-indicators">
+    <span>&darr; <code>input()</code></span>
+    <span>&uarr; <code>output()</code></span>
+  </div> -->
+
+  <app-update-marks
+    [marks]="marks()"
+    [defaultMarks]="defaultMarks"
+    (marksChange)="handleMarksChange($event)"
+    (resetMarks)="handleResetMarks($event)"
+  />
+</div>

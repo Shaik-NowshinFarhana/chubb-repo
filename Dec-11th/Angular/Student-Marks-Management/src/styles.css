@@ -1,0 +1,46 @@
+/* src/app/app.css
+.container {
+  max-width: 720px;
+  margin: 2rem auto;
+  font-family: Arial, sans-serif;
+  color: #1f2937;
+}
+
+.card {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  padding: 1.5rem;
+}
+
+.card h2 {
+  margin-top: 0;
+  font-size: 1.1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.summary-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.6rem 0;
+  font-size: 0.95rem;
+}
+
+.pass {
+  color: #15803d;
+  font-weight: 700;
+}
+
+.fail {
+  color: #b91c1c;
+  font-weight: 700;
+}
+
+.flow-indicators {
+  display: flex;
+  justify-content: space-between;
+  padding: 0.75rem 0.5rem;
+  font-size: 0.85rem;
+  color: #4b5563;
+} */
