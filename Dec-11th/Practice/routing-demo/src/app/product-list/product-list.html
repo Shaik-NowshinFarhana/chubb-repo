@@ -1,0 +1,21 @@
+<p>product-list works!</p>
+<div class="table-container">
+  <table class="product-table">
+    <thead>
+      <tr>
+        <th class="col-id">Product ID</th>
+        <th class="col-name">Product Name</th>
+        <th class="col-price">Price</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (product of products; track product.id) {
+        <tr>
+          <td class="col-id">{{ product.id }}</td>
+          <td class="col-name">{{ product.name }}</td>
+          <td class="col-price">{{ product.price }}</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>
