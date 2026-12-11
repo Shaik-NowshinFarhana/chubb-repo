@@ -1,0 +1,117 @@
+<div class="product-container">
+  <h2>Product Inventory</h2>
+
+  <div class="toolbar">
+    <button type="button" (click)="toggleProductsVisibility()">
+      {{ showProducts() ? 'Hide Products' : 'Show Products' }}
+    </button>
+
+    <button
+      type="button"
+      (click)="clearAllProducts()"
+      [disabled]="products().length === 0"
+    >
+      Clear All Products
+    </button>
+  </div>
+
+  @if (showProducts()) {
+    <table class="product-table">
+      <thead>
+        <tr>
+          <th>S.No</th>
+          <th>ID</th>
+          <th>Product</th>
+          <th>Price</th>
+          <th>Stock</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (product of products(); track product.id; let idx = $index) {
+          <tr>
+            <td>{{ idx + 1 }}</td>
+            <td>{{ product.id }}</td>
+            <td>{{ product.name }}</td>
+            <td>{{ product.price }}</td>
+            <td>{{ product.stock }}</td>
+            <td>
+              @if (product.stock > 5) {
+                <span class="badge in-stock">In Stock</span>
+              } @else if (product.stock >= 1 && product.stock <= 5) {
+                <span class="badge low-stock">Low Stock</span>
+              } @else {
+                <span class="badge out-of-stock">Out of Stock</span>
+              }
+            </td>
+            <td>
+              <button type="button" (click)="deleteProduct(product.id)">
+                Delete
+              </button>
+            </td>
+          </tr>
+        } @empty {
+          <tr>
+            <td colspan="7" class="empty-msg">No products available</td>
+          </tr>
+        }
+      </tbody>
+    </table>
+  } @else {
+    <p class="hidden-msg">Products list is currently hidden.</p>
+  }
+
+  <hr />
+
+  <section class="category-section">
+    <h3>Category Information</h3>
+
+    <div class="category-buttons">
+      <button
+        type="button"
+        [class.active]="selectedCategory() === 'Electronics'"
+        (click)="selectCategory('Electronics')"
+      >
+        Electronics
+      </button>
+      <button
+        type="button"
+        [class.active]="selectedCategory() === 'Accessories'"
+        (click)="selectCategory('Accessories')"
+      >
+        Accessories
+      </button>
+      <button
+        type="button"
+        [class.active]="selectedCategory() === 'Furniture'"
+        (click)="selectCategory('Furniture')"
+      >
+        Furniture
+      </button>
+    </div>
+
+    <div class="category-info">
+      @switch (selectedCategory()) {
+        @case ('Electronics') {
+          <p>
+            <strong>Electronics:</strong> Includes powered devices and displays such as laptops and monitors.
+          </p>
+        }
+        @case ('Accessories') {
+          <p>
+            <strong>Accessories:</strong> Includes peripherals and add-ons such as keyboards and mice.
+          </p>
+        }
+        @case ('Furniture') {
+          <p>
+            <strong>Furniture:</strong> Includes workspace essentials such as desks, chairs, and storage units.
+          </p>
+        }
+        @default {
+          <p>Select a category to view details.</p>
+        }
+      }
+    </div>
+  </section>
+</div>
