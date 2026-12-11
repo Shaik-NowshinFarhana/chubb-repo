@@ -1,0 +1,27 @@
+<h1>Employee Directory</h1>
+
+@for (emp of employees; track emp) {
+    <p>{{ emp }}</p>
+}
+
+<h2>Calculator Result</h2>
+enter values of a and b for calculation:
+<input type="number" [(ngModel)]="a">
+<input type="number" [(ngModel)]="b">
+<p>{{ result }}</p>
+<h2>Calculator Difference</h2>
+<button (click)="result = CalculatorService.calculateDifference(a, b)">
+  Calculate Difference  
+</button>
+<h2>Calculate Sum</h2>
+<button (click)="result = CalculatorService.calculateSum(a, b)">
+  Calculate Sum  
+</button>
+<h2>Calculator Product</h2>
+<button (click)="result = CalculatorService.calculateProduct(a, b)">
+  Calculate Product  
+</button>
+<h2>Calculator Quotient</h2>
+<button (click)="result = CalculatorService.calculateQuotient(a, b)">
+  Calculate Quotient  
+</button>
