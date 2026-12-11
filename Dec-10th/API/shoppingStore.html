@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Online Shopping Store</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+            background-color: #f1f5f9;
+        }
+
+        h1 {
+            color: #1e3a8a;
+            text-align: center;
+        }
+
+        button {
+            background-color: #2563eb;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+
+        button:disabled {
+            opacity: 0.6;
+            cursor: wait;
+        }
+
+        #productList {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background-color: white;
+            border-radius: 10px;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+        }
+
+        .card img {
+            width: 100%;
+            height: 150px;
+            object-fit: contain;
+        }
+
+        .card h3 {
+            font-size: 18px;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+        }
+
+        @media (max-width: 700px) {
+            #productList { grid-template-columns: repeat(2, 1fr); }
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1>Online Shopping Store</h1>
+
+    <button id="loadButton" onclick="loadProducts()">Load Products</button>
+
+    <p id="status" aria-live="polite"></p>
+
+    <div id="productList"></div>
+
+    <script>
+
+        // Create an element, set its text, and add it to a parent
+        function addElement(parent, tag, text, className) {
+            const element = document.createElement(tag);
+            element.textContent = text;
+            if (className) element.className = className;
+            parent.appendChild(element);
+            return element;
+        }
+
+        async function loadProducts() {
+
+            const status = document.getElementById("status");
+            const list = document.getElementById("productList");
+            const button = document.getElementById("loadButton");
+
+            try {
+
+                button.disabled = true;
+                status.textContent = "Loading products...";
+
+                // Call the REST API
+                const response = await fetch(
+                    "https://dummyjson.com/products?limit=12"
+                );
+
+                if (!response.ok) {
+                    throw new Error("API request failed");
+                }
+
+                // The products are inside data.products
+                const data = await response.json();
+
+                list.innerHTML = "";
+
+                data.products.forEach(product => {
+
+                    const card = addElement(list, "div", "", "card");
+
+                    const image = addElement(card, "img", "");
+                    image.src = product.thumbnail;
+                    image.alt = product.title;
+
+                    addElement(card, "h3", product.title);
+                    addElement(card, "p", product.category);
+                    addElement(card, "p", "$" + product.price, "price");
+                    addElement(card, "p", "Rating: " + product.rating + "/5");
+                    addElement(card, "p", "Stock: " + product.stock);
+
+                });
+
+                status.textContent =
+                    data.products.length + " products loaded";
+
+            } catch (error) {
+
+                status.textContent = error.message;
+
+            } finally {
+
+                button.disabled = false;
+
+            }
+        }
+
+    </script>
+
+</body>
+</html>
