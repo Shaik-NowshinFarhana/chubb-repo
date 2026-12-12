@@ -1,4 +1,7 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { RouterLink } from '@angular/router';
+import { ProductDetails } from '../product-details/product-details';
+import { ProductService } from '../product.service';
 
 export interface Product {
   id: number;
@@ -7,18 +10,13 @@ export interface Product {
 }
 
 @Component({
-  imports: [],
-  standalone: true,
   selector: 'app-product-list',
-  styleUrl: './product-list.css',
+  standalone: true,
+  imports: [ProductDetails, RouterLink],
   templateUrl: './product-list.html',
+  styleUrl: './product-list.css',
 })
 export class ProductList {
-  products: Product[] = [
-{ id: 101, name: 'Laptop', price: 55000 },
-    { id: 102, name: 'Smartphone', price: 25000 },
-    { id: 103, name: 'Monitor', price: 12000 },
-    { id: 104, name: 'Keyboard', price: 1500 },
-    { id: 105, name: 'Mouse', price: 800 },
-  ];
+  private productService = inject(ProductService);
+  products: Product[] = this.productService.getProducts();
 }

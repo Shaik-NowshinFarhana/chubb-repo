@@ -1,0 +1,13 @@
+<p>product-details works!</p>
+<div class="card-container">
+  @if (product) {
+    <h2>{{ product.name }}</h2>
+    <p><strong>Product ID:</strong> {{ product.id }}</p>
+    <p><strong>Price:</strong> {{ product.price | currency:'INR':'symbol':'1.0-0' }}</p>
+    <p><strong>Description:</strong> {{ product.description }}</p>
+    <a routerLink="/products" class="btn-back">← Back to Products</a>
+  } @else {
+    <p>Product not found.</p>
+    <a routerLink="/products" class="btn-back">← Back to Products</a>
+  }
+</div>
