@@ -1,0 +1,17 @@
+<form class="search-box" (ngSubmit)="onSearchSubmit()">
+  <input
+    type="text"
+    name="searchQuery"
+    [(ngModel)]="query"
+    (ngModelChange)="onQueryChange($event)"
+    placeholder="Search products, brands, or categories..."
+    aria-label="Search products"
+  />
+@if(query){
+  <button *ngIf="query" type="button" class="clear-btn" (click)="clearSearch()">
+    ✕
+  </button>
+}
+
+  <button type="submit" class="search-btn">Search</button>
+</form>

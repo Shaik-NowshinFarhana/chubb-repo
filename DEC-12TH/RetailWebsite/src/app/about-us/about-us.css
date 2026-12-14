@@ -1,0 +1,131 @@
+.about-page {
+  max-width: 1040px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+.about-hero {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 28px;
+  margin-bottom: 20px;
+}
+
+.eyebrow {
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #b12704;
+  letter-spacing: 0.06em;
+}
+
+.about-hero h1 {
+  margin: 8px 0;
+  font-size: 28px;
+}
+
+.tagline {
+  font-size: 16px;
+  font-weight: 600;
+  color: #232f3e;
+  margin: 0 0 10px;
+}
+
+.mission {
+  color: #555555;
+  line-height: 1.6;
+  margin: 0 0 20px;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.primary-btn {
+  background-color: #ff9900;
+  color: #111111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.secondary-btn {
+  border: 1px solid #cccccc;
+  color: #111111;
+  text-decoration: none;
+  font-weight: 600;
+  padding: 10px 18px;
+  border-radius: 4px;
+  font-size: 14px;
+  background: #fafafa;
+}
+
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.highlight-card {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+.highlight-label {
+  display: block;
+  font-size: 13px;
+  color: #555555;
+  margin-bottom: 6px;
+}
+
+.highlight-value {
+  display: block;
+  font-size: 24px;
+  color: #232f3e;
+  margin-bottom: 8px;
+}
+
+.highlight-desc {
+  margin: 0;
+  font-size: 13px;
+  color: #555555;
+  line-height: 1.5;
+}
+
+.values-section {
+  background: #ffffff;
+  border: 1px solid #e2e2e2;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.values-section h2 {
+  margin: 0 0 16px;
+  font-size: 20px;
+}
+
+.values-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.value-item h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+
+.value-item p {
+  margin: 0;
+  font-size: 14px;
+  color: #555555;
+  line-height: 1.5;
+}

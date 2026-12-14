@@ -1,0 +1,96 @@
+<section class="contact-page">
+  <div class="contact-card">
+    <h2>Contact Us</h2>
+    <p class="subtitle">
+      Have a question about an order, product, or store policy? Send us a message below.
+    </p>
+
+    @if (submitted && lastSubmittedData) {
+      <div class="success-banner">
+        <strong>Thank you, {{ lastSubmittedData.fullName }}!</strong>
+        <p>
+          Your inquiry regarding <strong>{{ lastSubmittedData.topic }}</strong> has been received.
+          We will reply to <strong>{{ lastSubmittedData.email }}</strong> shortly.
+        </p>
+      </div>
+    }
+
+    <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)" novalidate>
+      <!-- Full Name -->
+      <div class="form-group">
+        <label for="fullName">Full Name *</label>
+        <input
+          id="fullName"
+          type="text"
+          name="fullName"
+          [(ngModel)]="contactModel.fullName"
+          required
+          minlength="3"
+          placeholder="Enter your full name"
+          #nameCtrl="ngModel"
+        />
+        @if (nameCtrl.invalid && (nameCtrl.touched || nameCtrl.dirty)) {
+          <small class="error-text">Please enter at least 3 characters for your name.</small>
+        }
+      </div>
+
+      <!-- Email -->
+      <div class="form-group">
+        <label for="email">Email Address *</label>
+        <input
+          id="email"
+          type="email"
+          name="email"
+          [(ngModel)]="contactModel.email"
+          required
+          email
+          placeholder="you@example.com"
+          #emailCtrl="ngModel"
+        />
+        @if (emailCtrl.invalid && (emailCtrl.touched || emailCtrl.dirty)) {
+          <small class="error-text">Please enter a valid email address.</small>
+        }
+      </div>
+
+      <!-- Inquiry Topic -->
+      <div class="form-group">
+        <label for="topic">Topic</label>
+        <select
+          id="topic"
+          name="topic"
+          [(ngModel)]="contactModel.topic"
+        >
+          @for (topic of topics; track topic) {
+            <option [value]="topic">{{ topic }}</option>
+          }
+        </select>
+      </div>
+
+      <!-- Message -->
+      <div class="form-group">
+        <label for="message">Message *</label>
+        <textarea
+          id="message"
+          name="message"
+          rows="4"
+          [(ngModel)]="contactModel.message"
+          required
+          minlength="10"
+          placeholder="How can we help you?"
+          #msgCtrl="ngModel"
+        ></textarea>
+        @if (msgCtrl.invalid && (msgCtrl.touched || msgCtrl.dirty)) {
+          <small class="error-text">Please enter a message (at least 10 characters).</small>
+        }
+      </div>
+
+      <button
+        type="submit"
+        class="submit-btn"
+        [disabled]="contactForm.invalid"
+      >
+        Send Message
+      </button>
+    </form>
+  </div>
+</section>

@@ -1,0 +1,49 @@
+<section class="home-page">
+
+  <div class="home-search-bar">
+    <app-search-box (searchChange)="onSearchChange($event)"></app-search-box>
+  </div>
+  
+  <!-- 1. Hero Banner -->
+  @for (banner of banners; track banner.id) {
+    <div class="hero-banner">
+      <div class="hero-content">
+        <h1>{{ banner.title }}</h1>
+        <p>{{ banner.subtitle }}</p>
+        <a [routerLink]="banner.targetRoute" class="hero-btn">{{ banner.ctaText }}</a>
+      </div>
+    </div>
+  }
+
+  <!-- 2. Storefront Category Cards -->
+  <div class="tiles-grid">
+    @for (tile of featuredTiles; track tile.id) {
+      <article class="tile-card">
+        <h2>{{ tile.heading }}</h2>
+        <img [src]="tile.imageUrl" [alt]="tile.heading" />
+        <a routerLink="/products" class="tile-link">{{ tile.linkLabel }}</a>
+      </article>
+    }
+  </div>
+
+  <!-- 3. Today's Deals Row -->
+  <section class="deals-section">
+    <div class="deals-header">
+      <h2>Today's Top Deals</h2>
+      <a routerLink="/products" class="see-all-link">See all products</a>
+    </div>
+
+    <div class="deals-row">
+      @for (deal of todayDeals; track deal.id) {
+        <a [routerLink]="['/products', deal.id]" class="deal-card">
+          <img [src]="deal.imageUrl" [alt]="deal.title" />
+          <h3>{{ deal.title }}</h3>
+          <div class="deal-pricing">
+            <span class="deal-price">₹{{ deal.price }}</span>
+            <span class="deal-mrp">₹{{ deal.originalPrice }}</span>
+          </div>
+        </a>
+      }
+    </div>
+  </section>
+</section>

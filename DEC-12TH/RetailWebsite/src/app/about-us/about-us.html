@@ -1,0 +1,38 @@
+<section class="about-page">
+  <!-- Hero / Brand Story -->
+  <header class="about-hero">
+    <span class="eyebrow">About Us</span>
+    <h1>{{ storeName }}</h1>
+    <p class="tagline">{{ tagline }}</p>
+    <p class="mission">{{ missionText }}</p>
+
+    <div class="hero-actions">
+      <a routerLink="/products" class="primary-btn">Explore Products</a>
+      <a routerLink="/contact-us" class="secondary-btn">Contact Our Team</a>
+    </div>
+  </header>
+
+  <!-- Key Store Metrics / Highlights -->
+  <section class="highlights-grid">
+    @for (item of highlights; track item.id) {
+      <article class="highlight-card">
+        <span class="highlight-label">{{ item.label }}</span>
+        <strong class="highlight-value">{{ item.value }}</strong>
+        <p class="highlight-desc">{{ item.description }}</p>
+      </article>
+    }
+  </section>
+
+  <!-- Core Values -->
+  <section class="values-section">
+    <h2>What We Stand For</h2>
+    <div class="values-list">
+      @for (val of coreValues; track val.id) {
+        <div class="value-item">
+          <h3>{{ val.title }}</h3>
+          <p>{{ val.summary }}</p>
+        </div>
+      }
+    </div>
+  </section>
+</section>
