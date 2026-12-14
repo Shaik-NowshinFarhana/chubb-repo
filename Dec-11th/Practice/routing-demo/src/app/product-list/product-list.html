@@ -1,27 +1,28 @@
-<p>product-list works!</p>
-<div class="table-container">
-  <table class="product-table">
-    <thead>
-      <tr>
-        <th class="col-id">Product ID</th>
-        <th class="col-name">Product Name</th>
-        <th class="col-price">Price</th>
-        <th class="col-action">Action</th>
-      </tr>
-    </thead>
-    <tbody>
-      @for (product of products; track product.id) {
+<h2>Product Catalog</h2>
+
+<table border="1" cellpadding="10">
+
+    <tr>
+        <th>Product ID</th>
+        <th>Product Name</th>
+        <th>Price</th>
+        <th>Action</th>
+    </tr>
+
+    @for (product of products; track product.id) {
+
         <tr>
-          <td class="col-id">{{ product.id }}</td>
-          <td class="col-name">{{ product.name }}</td>
-          <td class="col-price">{{ product.price }}</td>
-           <td>
-            <a class="btn-details" [routerLink]="['/products', product.id]">
-              View Details
-            </a>
-          </td>
+            <td>{{ product.id }}</td>
+            <td>{{ product.name }}</td>
+            <td>{{ product.price }}</td>
+
+            <td>
+                <a [routerLink]="['/product-details', product.id, product.name]">
+                    View Details
+                </a>
+            </td>
         </tr>
-      }
-    </tbody>
-  </table>
-</div>
+
+    }
+
+</table>

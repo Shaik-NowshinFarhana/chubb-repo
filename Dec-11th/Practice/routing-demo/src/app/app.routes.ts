@@ -12,7 +12,14 @@ export const routes: Routes = [
     { path: 'employees', component: Employees },
     { path: 'employees/:id', component: EmployeeDetails },
     { path: 'about', component: About },
-    { path: 'products', component: ProductList },
+
+    //2parameters,1parameter,missing parameter--handling missing values
+
+    { path: '', redirectTo: 'products', pathMatch: 'full' },
+   { path: 'products', component: ProductList },
+  { path: 'product-details/:id/:name', component: ProductDetails },
+  { path: 'product-details/:id', component: ProductDetails },
+  { path: 'product-details', component: ProductDetails },
     { path: 'products/:id', component: ProductDetails },
     { path: '**', component: Notfound }
 ];
