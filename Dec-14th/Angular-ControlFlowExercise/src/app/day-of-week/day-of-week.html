@@ -1,0 +1,22 @@
+<p>day-of-week works!</p>
+
+
+<div>
+  @for (num of Days; track num) {
+    <button type="button" (click)="setDay(num)">{{ num }}</button>
+  }
+</div>
+
+<h3>
+  Selected Day:
+  @switch (Day) {
+    @case (1) { Monday }
+    @case (2) { Tuesday }
+    @case (3) { Wednesday }
+    @case (4) { Thursday }
+    @case (5) { Friday }
+    @case (6) { Saturday }
+    @case (7) { Sunday }
+    @default { Invalid Day }
+  }
+</h3>

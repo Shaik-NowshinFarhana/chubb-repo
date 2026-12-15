@@ -1,0 +1,132 @@
+<!-- <div class="card">
+  <div class="card-header">
+    <h2>Account Registration</h2>
+  </div>
+
+  <div class="card-body">
+    
+    <div class="form-group">
+      <label for="username">Username</label>
+      <input
+        id="username"
+        type="text"
+        [(ngModel)]="username"
+        (ngModelChange)="updateStatus()"
+        placeholder="Enter username"
+      />
+      @if (hasSpaces) {
+        <small class="error-text" color="red">Username cannot contain spaces.</small>
+      }
+    </div>
+
+    
+    <div class="form-group">
+      <label for="samplePassword">Sample Password</label>
+      <input
+        id="samplePassword"
+        type="password"
+        [(ngModel)]="samplePassword"
+        (ngModelChange)="updateStatus()"
+        placeholder="Enter password"
+      />
+    </div>
+
+    
+    <div class="form-group">
+      <label for="confirmSamplePassword">Confirm Sample Password</label>
+      <input
+        id="confirmSamplePassword"
+        type="password"
+        [(ngModel)]="confirmSamplePassword"
+        (ngModelChange)="updateStatus()"
+        placeholder="Confirm password"
+      />
+      @if (!passwordsMatch) {
+        <small class="error-text" color="red">⊗ Passwords do not match.</small>
+      }
+    </div>
+
+    
+    <button
+      type="button"
+      class="register-btn"
+      [disabled]="!isFormValid"
+      (click)="onRegister()"
+    >
+      Register
+    </button>
+
+    
+    <p class="status-text">Form Status: <strong>{{ formStatus }}</strong></p>
+  </div>
+</div> -->
+
+<h2>Account Registration</h2>
+
+<form [formGroup]="registrationForm"
+      (ngSubmit)="register()">
+
+    <label>Username:</label>
+
+    <input type="text" formControlName="username">
+
+    @if (registrationForm.controls.username.hasError('spacesNotAllowed')) {
+
+        <p style="color: red;">
+            Username cannot contain spaces.
+        </p>
+
+    }
+
+    <br><br>
+
+    <label>Password:</label>
+
+    <input type="password" formControlName="password">
+
+    @if (registrationForm.controls.password.hasError('minlength')) {
+
+        <p style="color: red;">
+            Password must contain at least 6 characters.
+        </p>
+
+    }
+
+    <br><br>
+
+    <label>Confirm Password:</label>
+
+    <input type="password" formControlName="confirmPassword">
+
+    @if (registrationForm.hasError('passwordMismatch')
+         && registrationForm.controls.confirmPassword.dirty) {
+
+        <p style="color: red;">
+            Passwords do not match.
+        </p>
+
+    }
+
+    <br><br>
+<label >Mobile Number: </label>
+<input type="text" formControlName="mobileNumber">
+
+@if (registrationForm.controls.mobileNumber.hasError('pattern')) {
+
+    <p style="color: red;">
+        Mobile number must be 10 digits.
+    </p>
+
+}
+
+<br><br>
+    <button type="submit"
+            [disabled]="registrationForm.invalid">
+
+        Register
+
+    </button>
+
+</form>
+
+<p>Form Status: {{ registrationForm.status }}</p>

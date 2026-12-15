@@ -1,0 +1,203 @@
+/* Page Background (Dark Slate Frame like Image 1) */
+:host {
+  display: block;
+  min-height: 100vh;
+  background-color: #e1e1e2;
+  padding: 32px 16px;
+  box-sizing: border-box;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, sans-serif;
+}
+
+/* Main White Card */
+.card-container {
+  max-width: 780px;
+  margin: 0 auto;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.25);
+  overflow: hidden;
+}
+
+/* Deep Navy Header */
+.card-header {
+  background-color: #1d398f;
+  padding: 18px 26px;
+}
+
+.card-header h2 {
+  margin: 0;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+/* Card Content Area */
+.card-body {
+  padding: 24px 26px 28px;
+}
+
+/* Customer Name & Mobile Number Fields */
+.form-group {
+  margin-bottom: 18px;
+}
+
+.form-group label {
+  display: block;
+  font-size: 13px;
+  font-weight: 600;
+  color: #525866;
+  margin-bottom: 8px;
+}
+
+/* Full-Width Pill Inputs for Name & Mobile */
+.form-group input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 18px;
+  font-size: 14px;
+  color: #1f2329;
+  background-color: #ffffff;
+  border: 1px solid #e2e5ec;
+  border-radius: 999px;
+  outline: none;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.form-group input[type="text"]:focus {
+  border-color: #8b95a5;
+  box-shadow: 0 0 0 3px rgba(29, 57, 143, 0.08);
+}
+
+/* "Customer Addresses" Section Heading */
+.section-title {
+  font-size: 15.5px;
+  font-weight: 700;
+  color: #2166ce;
+  margin: 26px 0 14px;
+}
+
+/* Individual Address Sub-Card */
+.address-card {
+  background-color: #ffffff;
+  border: 1px solid #eceef2;
+  border-radius: 10px;
+  padding: 16px 18px 18px;
+  margin-bottom: 14px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.02);
+}
+
+.address-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.address-card-header label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #374151;
+}
+
+/* Address Text Input (Slightly Rounded Rectangle like Image 1) */
+.address-card input[type="text"] {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  font-size: 14px;
+  color: #21c189;
+  background-color: #ffffff;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.address-card input[type="text"]:focus {
+  border-color: #6b7280;
+}
+
+/* Remove Button (Soft Red Text + Thin Red Border Pill) */
+.btn-remove {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  background-color: #ffffff;
+  color: #dc2626;
+  border: 1px solid #f5b7b7;
+  border-radius: 999px;
+  padding: 5px 13px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-remove:hover {
+  background-color: #fff5f5;
+}
+
+/* Bottom Action Buttons Row */
+.action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+/* "+ Add Address" Pill Button */
+.btn-add {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #ffffff;
+  color: #105fd6;
+  border: 1px solid #d5d9e2;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-add:hover:not(:disabled) {
+  background-color: #f8f9fb;
+}
+
+.btn-add:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* "Clear All" Pill Button */
+.btn-clear {
+  background-color: #ffffff;
+  color: #dc2626;
+  border: 1px solid #f5b7b7;
+  border-radius: 999px;
+  padding: 8px 16px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.btn-clear:hover {
+  background-color: #fff5f5;
+}
+
+/* Footer Counter ("Total Addresses: 2 / 5") */
+.counter-text {
+  margin: 14px 0 0;
+  font-size: 13px;
+  font-weight: 700;
+  color: #c749ea;
+}
+
+.empty-text {
+  font-size: 13px;
+  color: #557fd3;
+  margin: 8px 0 14px;
+}
