@@ -1,0 +1,48 @@
+<div class="cart-container">
+  <div class="cart-header">
+    <h2>Shopping Cart</h2>
+  </div>
+
+  <div class="cart-counter">
+    <p>Current Cart Count</p>
+    <h3 class="count-value">{{ cartCount$.value }}</h3>
+
+    <div class="actions-bar">
+      <button type="button" (click)="removeProduct()">- Remove</button>
+      <button type="button" (click)="addProduct()">+ Add Product</button>
+    </div>
+  </div>
+
+  <div class="subscribers-grid">
+    <div class="subscriber-card">
+      <h4>Subscriber 1</h4>
+      <p class="status">{{ sub1Active() ? 'Subscribed' : 'Not subscribed' }}</p>
+      <p class="value">{{ sub1Value() ?? '—' }}</p>
+      <button type="button" (click)="subscribe1()">Subscribe</button>
+    </div>
+
+    <div class="subscriber-card">
+      <h4>Subscriber 2</h4>
+      <p class="status">{{ sub2Active() ? 'Subscribed' : 'Not subscribed' }}</p>
+      <p class="value">{{ sub2Value() ?? '—' }}</p>
+      <button type="button" (click)="subscribe2()">Subscribe</button>
+    </div>
+  </div>
+
+  <div class="console-box">
+    <p>Console output</p>
+    @if (logs().length === 0) {
+      <p>No subscriber output yet.</p>
+    } @else {
+      <ul>
+        @for (line of logs(); track $index) {
+          <li>{{ line }}</li>
+        }
+      </ul>
+    }
+  </div>
+
+  <div>
+    <button type="button" (click)="resetDemo()">Reset Demo</button>
+  </div>
+</div>

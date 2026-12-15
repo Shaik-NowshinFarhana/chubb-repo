@@ -1,0 +1,21 @@
+<div class="timer-card">
+  <h2>Countdown Timer</h2>
+
+  <div class="display">{{ formattedTime() }}</div>
+
+  <p class="status">{{ status() }}</p>
+
+  <div class="actions">
+    <button (click)="startCounter()" [disabled]="isRunning()">
+      Start Timer
+    </button>
+
+    <button (click)="stopCounter()" [disabled]="!isRunning()">
+      Stop Timer
+    </button>
+
+    <button (click)="resetCounter()">
+      Reset Timer
+    </button>
+  </div>
+</div>

@@ -1,0 +1,9 @@
+<p>Current Temperature: {{ temperature() ?? '--' }} °C</p>
+
+<button type="button" (click)="startObservable()">
+  Start Monitoring
+</button>
+
+<button type="button" (click)="stopObservable()">
+  Stop Monitoring
+</button>

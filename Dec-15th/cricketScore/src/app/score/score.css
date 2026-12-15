@@ -1,0 +1,136 @@
+/* Main Card Shell (~80% of the reference layout density & proportions) */
+.cart-container {
+  max-width: 620px;
+  margin: 18px auto;
+  padding: 16px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  background-color: #ffffff;
+  font-family: Arial, sans-serif;
+  color: #111827;
+}
+
+.cart-header {
+  margin-bottom: 12px;
+}
+
+.cart-header h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+/* Cart Count Panel */
+.cart-counter {
+  padding: 14px 12px;
+  margin-bottom: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #5cb7b8;
+  text-align: center;
+}
+
+.cart-counter p {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: #4b5563;
+}
+
+.cart-counter .count-value {
+  margin: 0 0 10px;
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+.actions-bar {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Two-Column Subscriber Cards (Side-by-Side) */
+.subscribers-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.subscriber-card {
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background-color: #ffffff;
+}
+
+.subscriber-card h4 {
+  margin: 0 0 4px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.subscriber-card .status {
+  margin: 0 0 8px;
+  font-size: 12px;
+  color: #6b7280;
+}
+
+.subscriber-card .value {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.subscriber-card button {
+  width: 100%;
+}
+
+/* Buttons */
+button {
+  padding: 6px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  background-color: #f3f4f6;
+  color: #111827;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #e5e7eb;
+}
+
+/* Console Output Box */
+.console-box {
+  padding: 10px 12px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background-color: #e0e8e6;
+  color: #f4f4f5;
+  min-height: 76px;
+}
+
+.console-box p {
+  margin: 0 0 4px;
+  font-size: 12px;
+  color: #e20000;
+}
+
+.console-box ul {
+  margin: 0;
+  padding-left: 16px;
+}
+
+.console-box li {
+  margin-bottom: 2px;
+  font-family: monospace;
+  font-size: 12px;
+}
+
+/* Full-Width Reset Button */
+.cart-container > div:last-child button {
+  width: 100%;
+}
