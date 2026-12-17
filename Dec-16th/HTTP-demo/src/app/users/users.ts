@@ -34,6 +34,16 @@ export class Users {
     });
 
   }
+  loadAllUsers() {
+  this.userService.getUsers().subscribe({
+    next: (allUsers) => {
+      console.log('All users count:', allUsers.length);
+    },
+    error: (err) => {
+      console.error('Failed to load users:', err);
+    },
+  });
+}
 
   // GET USER BY ID
 
@@ -143,6 +153,7 @@ export class Users {
     });
 
   }
+  
 
   // DELETE
 
