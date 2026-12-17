@@ -94,7 +94,9 @@ export class AccountRegistration {
       Validators.required
     ]),
 
-    mobileNumber: new FormControl('', [
+    mobileNumber: new
+    
+    FormControl('', [
       Validators.required,
       Validators.pattern('^[0-9]{10}$')
     ])
