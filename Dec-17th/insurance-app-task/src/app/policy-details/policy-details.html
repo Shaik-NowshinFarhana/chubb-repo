@@ -1,0 +1,16 @@
+<p>policy-details works!</p>
+<div *ngIf="policy; else notFound" style="border: 1px solid #cbd5e1; border-radius: 8px; padding: 2rem;">
+  <h2>{{ policy.name }}</h2>
+  <p><strong>Type:</strong> {{ policy.type }}</p>
+  <p><strong>Premium:</strong> {{ policy.premium }}</p>
+  <p><strong>Coverage Amount:</strong> {{ policy.coverage }}</p>
+  <p><strong>Description:</strong> {{ policy.description }}</p>
+  <br />
+  <a routerLink="/policies" style="color: #0284c7; text-decoration: none;">← Back to Policies</a>
+</div>
+
+<ng-template #notFound>
+  <h3>Policy not found!</h3>
+  <p>No policy matches the ID in the URL.</p>
+  <a routerLink="/policies">← Back to Policies</a>
+</ng-template>
