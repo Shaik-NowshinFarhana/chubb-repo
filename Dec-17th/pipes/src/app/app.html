@@ -1,0 +1,30 @@
+<h2>Angular Pipes Demonstration</h2>
+
+<p>Original Name: {{ name }}</p>
+
+<p>Uppercase: {{ name | uppercase }}</p>
+
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<p>Titlecase: {{ name | titlecase }}</p>
+
+<p>Salary: {{ salary | currency:'INR' }}</p>
+
+<p>Joining Date: {{ joiningDate | date:'dd-MMM-yyyy' }}</p>
+
+<p>Performance: {{ performance | percent }}</p>
+
+<p>Rating: {{ rating | number:'1.2-2' }}</p>
+
+<p>Short Name: {{ name | slice:0:5 }}</p>
+
+<pre>{{ employee | json }}</pre>
+
+<h2>Multiple pipes</h2>
+<p>Joininng Date:{{joiningDate | date:'dd-MMM-yyyy' | uppercase}}</p>
+
+<H1 STYLE="color:blue">Custom Pipe:-Masked Pipe Name</H1>
+<h2>CUSTOMER INFORMATION</h2>
+<P>POLICY NUMBER:{{policyNumber | mask}}</P>
+<p>Account Number: {{accountNumber | mask}}</p>
+<p>Mobile Number: {{mobileNumber | mask}}</p>
