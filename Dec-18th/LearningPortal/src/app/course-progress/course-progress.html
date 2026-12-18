@@ -1,0 +1,18 @@
+<p>course-progress works!</p>
+ <h3>Course Progress</h3>
+    <table border="1" cellpadding="6" cellspacing="0">
+      <thead>
+        <tr>
+          <th>Course</th>
+          <th>Progress</th>
+        </tr>
+      </thead>
+      <tbody>
+        @for (course of courses; track course.id) {
+          <tr>
+            <td>{{ course.title }}</td>
+            <td>{{ course.progress }}%</td>
+          </tr>
+        }
+      </tbody>
+    </table>

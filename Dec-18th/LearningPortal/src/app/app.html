@@ -1,0 +1,21 @@
+<!-- src/app/app.html -->
+<header class="topbar">
+  <h1>Learning Portal</h1>
+  <nav class="nav">
+    <a routerLink="/home" routerLinkActive="active">Home</a>
+    <a routerLink="/courses" routerLinkActive="active">Courses</a>
+    <a routerLink="/dashboard" routerLinkActive="active">Dashboard</a>
+
+    @if (auth.isLoggedIn()) {
+      <button type="button" (click)="logout()">Logout</button>
+    } @else {
+      <a routerLink="/login" routerLinkActive="active">Login</a>
+    }
+  </nav>
+  <p class="meta">Current route: {{ currentRoute() }}</p>
+  <p class="meta">{{ auth.isLoggedIn() ? 'Logged in' : 'Not logged in' }}</p>
+</header>
+
+<main class="content">
+  <router-outlet />
+</main>
