@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "ConsoleApp10-Inheritance_Composition/1.0.0": {
+        "runtime": {
+          "ConsoleApp10-Inheritance_Composition.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "ConsoleApp10-Inheritance_Composition/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

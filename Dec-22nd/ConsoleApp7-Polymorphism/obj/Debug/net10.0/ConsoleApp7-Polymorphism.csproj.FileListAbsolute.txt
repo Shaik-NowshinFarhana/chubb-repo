@@ -1,0 +1,16 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.csproj.CoreCompileInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\bin\Debug\net10.0\ConsoleApp7-Polymorphism.exe
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\bin\Debug\net10.0\ConsoleApp7-Polymorphism.deps.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\bin\Debug\net10.0\ConsoleApp7-Polymorphism.runtimeconfig.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\bin\Debug\net10.0\ConsoleApp7-Polymorphism.runtimeconfig.dev.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\bin\Debug\net10.0\ConsoleApp7-Polymorphism.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\bin\Debug\net10.0\ConsoleApp7-Polymorphism.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\refint\ConsoleApp7-Polymorphism.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleApp7-Polymorphism.genruntimeconfig.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ref\ConsoleApp7-Polymorphism.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp7-Polymorphism\obj\Debug\net10.0\ConsoleA.263EDE8D.Up2Date

@@ -1,0 +1,16 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.csproj.CoreCompileInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\bin\Debug\net10.0\ConsoleApp10-Inheritance_Composition.exe
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\bin\Debug\net10.0\ConsoleApp10-Inheritance_Composition.deps.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\bin\Debug\net10.0\ConsoleApp10-Inheritance_Composition.runtimeconfig.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\bin\Debug\net10.0\ConsoleApp10-Inheritance_Composition.runtimeconfig.dev.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\bin\Debug\net10.0\ConsoleApp10-Inheritance_Composition.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\bin\Debug\net10.0\ConsoleApp10-Inheritance_Composition.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\refint\ConsoleApp10-Inheritance_Composition.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleApp10-Inheritance_Composition.genruntimeconfig.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ref\ConsoleApp10-Inheritance_Composition.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp10-Inheritance_Composition\obj\Debug\net10.0\ConsoleA.64824BF2.Up2Date

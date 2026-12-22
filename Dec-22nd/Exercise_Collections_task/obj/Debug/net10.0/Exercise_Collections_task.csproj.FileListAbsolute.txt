@@ -1,0 +1,16 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\bin\Debug\net10.0\Exercise_Collections_task.exe
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\bin\Debug\net10.0\Exercise_Collections_task.deps.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\bin\Debug\net10.0\Exercise_Collections_task.runtimeconfig.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\bin\Debug\net10.0\Exercise_Collections_task.runtimeconfig.dev.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\bin\Debug\net10.0\Exercise_Collections_task.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\bin\Debug\net10.0\Exercise_Collections_task.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.csproj.CoreCompileInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\refint\Exercise_Collections_task.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise_Collections_task.genruntimeconfig.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\ref\Exercise_Collections_task.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Exercise_Collections_task\obj\Debug\net10.0\Exercise.C06BD5F2.Up2Date
