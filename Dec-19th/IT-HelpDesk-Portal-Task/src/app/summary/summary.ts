@@ -1,9 +1,11 @@
-import { Component } from '@angular/core';
+import { Component, inject } from '@angular/core';
+import { TicketService } from '../ticket';
 
 @Component({
-  imports: [],
   selector: 'app-summary',
-  styleUrl: './summary.css',
   templateUrl: './summary.html',
+  styleUrl: './summary.css',
 })
-export class Summary {}
+export class Summary {
+  protected ticketService = inject(TicketService);
+}

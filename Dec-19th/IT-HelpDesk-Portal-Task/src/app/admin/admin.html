@@ -1,1 +1,17 @@
 <p>admin works!</p>
+<h2>Admin Console</h2>
+<p>Administrator-only ticket resolution and token check.</p>
+
+<button type="button" (click)="testProtectedApi()">Verify Auth Token (/auth/me)</button>
+<p><a routerLink="/dashboard/tickets">Back to Tickets</a></p>
+
+<ul>
+  @for (ticket of ticketService.tickets(); track ticket.id) {
+    <li>
+      {{ ticket.id }} - {{ ticket.title }} ({{ ticket.status }})
+      @if (ticket.status === 'Open') {
+        <button type="button" (click)="resolve(ticket.id)">Resolve</button>
+      }
+    </li>
+  }
+</ul>

@@ -1,1 +1,8 @@
 <p>summary works!</p>
+<h3>Ticket Summary</h3>
+<ul>
+  <li>Total Tickets: <strong>{{ ticketService.totalCount() }}</strong></li>
+  <li>Open Tickets: <strong>{{ ticketService.openCount() }}</strong></li>
+  <li>Resolved Tickets: <strong>{{ ticketService.resolvedCount() }}</strong></li>
+</ul>
+<p><a routerLink="/dashboard/tickets">Back to Tickets</a></p>

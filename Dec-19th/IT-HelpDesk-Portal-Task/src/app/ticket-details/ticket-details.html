@@ -1,1 +1,18 @@
 <p>ticket-details works!</p>
+<h3>Ticket Details</h3>
+
+@if (ticket(); as t) {
+  <p><strong>ID:</strong> {{ t.id }}</p>
+  <p><strong>Title:</strong> {{ t.title }}</p>
+  <p><strong>Description:</strong> {{ t.description }}</p>
+  <p><strong>Priority:</strong> {{ t.priority }}</p>
+  <p><strong>Status:</strong> {{ t.status }}</p>
+
+  @if (auth.isAdmin() && t.status === 'Open') {
+    <button type="button" (click)="resolve(t.id)">Resolve Ticket</button>
+  }
+} @else {
+  <p style="color: red;">Ticket not found. Invalid ticket ID.</p>
+}
+
+<p><a routerLink="/dashboard/tickets">Back to Tickets</a></p>

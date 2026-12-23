@@ -7,9 +7,9 @@ import { TicketDetails } from './ticket-details/ticket-details';
 import { Summary } from './summary/summary';
 import { Admin } from './admin/admin';
 import { AccessDenied } from './access-denied/access-denied';
-import { authGuard } from './auth.guard';
-import { adminGuard } from './admin.guard';
-import { ticketDetailResolver } from './ticket-detail.resolver';
+import { authGuard } from './auth-guard';
+import { adminGuard } from './admin-guard';
+import { ticketDetailResolver } from './ticket-detail-resolver';
 
 export const routes: Routes = [
   { path: '', redirectTo: 'home', pathMatch: 'full' },
