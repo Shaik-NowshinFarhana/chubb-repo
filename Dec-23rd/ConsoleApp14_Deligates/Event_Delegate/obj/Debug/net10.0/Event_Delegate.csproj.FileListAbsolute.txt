@@ -1,0 +1,16 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\bin\Debug\net10.0\Event_Delegate.exe
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\bin\Debug\net10.0\Event_Delegate.deps.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\bin\Debug\net10.0\Event_Delegate.runtimeconfig.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\bin\Debug\net10.0\Event_Delegate.runtimeconfig.dev.json
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\bin\Debug\net10.0\Event_Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\bin\Debug\net10.0\Event_Delegate.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.csproj.CoreCompileInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\refint\Event_Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_Delegate.genruntimeconfig.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\ref\Event_Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\Event_Delegate\obj\Debug\net10.0\Event_De.67E3E970.Up2Date

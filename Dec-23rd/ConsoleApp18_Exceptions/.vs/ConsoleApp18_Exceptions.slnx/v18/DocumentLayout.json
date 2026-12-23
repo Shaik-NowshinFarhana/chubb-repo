@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shaik Nowshinfarhana\\source\\repos\\ConsoleApp18_Exceptions\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3D846DE2-69EF-409A-8E4C-97D2ACAD7681}|ConsoleApp18_Exceptions.csproj|c:\\users\\shaik nowshinfarhana\\source\\repos\\consoleapp18_exceptions\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3D846DE2-69EF-409A-8E4C-97D2ACAD7681}|ConsoleApp18_Exceptions.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shaik Nowshinfarhana\\source\\repos\\ConsoleApp18_Exceptions\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Shaik Nowshinfarhana\\source\\repos\\ConsoleApp18_Exceptions\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAmwDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T10:26:55.827Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

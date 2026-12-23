@@ -1,0 +1,4 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\obj\Debug\net10.0\ConsoleApp14_Deligates.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\obj\Debug\net10.0\ConsoleApp14_Deligates.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\obj\Debug\net10.0\ConsoleApp14_Deligates.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\ConsoleApp14_Deligates\obj\Debug\net10.0\ConsoleApp14_Deligates.csproj.CoreCompileInputs.cache

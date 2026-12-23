@@ -1,0 +1,38 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Shaik Nowshinfarhana\\source\\repos\\ConsoleApp14_Deligates\\Lambda_Expressions\u0026Delegate\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{92070938-154F-44AA-8B3F-4F7FB551CDB3}|Lambda_Expressions\u0026Delegate.csproj|c:\\users\\shaik nowshinfarhana\\source\\repos\\consoleapp14_deligates\\lambda_expressions\u0026delegate\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{92070938-154F-44AA-8B3F-4F7FB551CDB3}|Lambda_Expressions\u0026Delegate.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Shaik Nowshinfarhana\\source\\repos\\ConsoleApp14_Deligates\\Lambda_Expressions\u0026Delegate\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Shaik Nowshinfarhana\\source\\repos\\ConsoleApp14_Deligates\\Lambda_Expressions\u0026Delegate\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T07:06:43.65Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

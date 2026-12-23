@@ -1,0 +1,16 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\bin\Debug\net10.0\4.LINQ_JOINS.exe
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\bin\Debug\net10.0\4.LINQ_JOINS.deps.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\bin\Debug\net10.0\4.LINQ_JOINS.runtimeconfig.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\bin\Debug\net10.0\4.LINQ_JOINS.runtimeconfig.dev.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\bin\Debug\net10.0\4.LINQ_JOINS.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\bin\Debug\net10.0\4.LINQ_JOINS.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.csproj.CoreCompileInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\refint\4.LINQ_JOINS.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_JOINS.genruntimeconfig.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\ref\4.LINQ_JOINS.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\4.LINQ_JOINS\obj\Debug\net10.0\4.LINQ_J.D4C6BEA9.Up2Date

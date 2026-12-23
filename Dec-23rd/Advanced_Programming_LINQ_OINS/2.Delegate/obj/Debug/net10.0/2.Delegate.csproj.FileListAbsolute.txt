@@ -1,0 +1,16 @@
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\bin\Debug\net10.0\2.Delegate.exe
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\bin\Debug\net10.0\2.Delegate.deps.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\bin\Debug\net10.0\2.Delegate.runtimeconfig.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\bin\Debug\net10.0\2.Delegate.runtimeconfig.dev.json
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\bin\Debug\net10.0\2.Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\bin\Debug\net10.0\2.Delegate.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.AssemblyInfoInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.AssemblyInfo.cs
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.csproj.CoreCompileInputs.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\refint\2.Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.pdb
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.genruntimeconfig.cache
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\ref\2.Delegate.dll
+C:\Users\Shaik Nowshinfarhana\source\repos\Advanced_Programming_LINQ_OINS\2.Delegate\obj\Debug\net10.0\2.Delegate.csproj.Up2Date
