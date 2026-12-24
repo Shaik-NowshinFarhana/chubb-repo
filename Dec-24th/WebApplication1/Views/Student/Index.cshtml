@@ -1,0 +1,66 @@
+﻿@*
+    ================Retrieve data from backend===================
+    
+        <h1>Student Details</h1>
+        <p>Name:@ViewData["Name"]</p>
+        <p>Age:@ViewData["Age"]</p>
+        <p>Course:@ViewData["Course"]</p>
+        <p>Marks:@ViewData["Marks"]</p> 
+
+*@
+
+
+
+@* 
+=======Collections accessing========
+
+            <h1>Student</h1>
+            @{
+                var students = ViewData["Students"] as List<string>;
+
+            }
+
+            @if(students!=null)
+            {
+                <ul>
+                    @foreach(var student in students)
+                    {
+                        <li>@student</li>
+                    }
+                </ul>
+            } 
+*@
+
+
+<!--   ViewBag  Dynamic Type  -->
+@* 
+    <h1>Student Details--using ViewBag</h1>
+    <p>Name:@ViewBag.Name</p>
+    <p>Age:@ViewBag.Age</p>
+    <p>Course:@ViewBag.Course</p>
+    <p>Marks:@ViewBag.Marks</p> 
+
+*@
+
+
+
+<!--       Advantage of ViewBag     -->
+
+<h1>Student List </h1>
+<ul>
+    @foreach(var student in ViewBag.Students)
+    {
+        <li>@student</li>
+    }
+</ul>
+
+<!--- Temp data in details.cshtml-->
+
+
+@* Models *@
+@model WebApplication1.Models.Student
+<h1>Student Details--using ViewBag</h1>
+<p>Name:@Model.Name</p>
+<p>Age:@Model.Id</p>
+<p>Course:@Model.Course</p>
+<p>Marks:@Model.Marks</p> 
