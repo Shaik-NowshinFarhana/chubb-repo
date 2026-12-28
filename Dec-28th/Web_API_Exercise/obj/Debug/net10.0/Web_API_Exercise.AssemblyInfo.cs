@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Web_API_Exercise")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+722868c47031de040f04ec1677ea2816753f4d05")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+494d8ac0c0e3866b1d3ccb560ac0aa565c68fec0")]
 [assembly: System.Reflection.AssemblyProductAttribute("Web_API_Exercise")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Web_API_Exercise")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -1,0 +1,6 @@
+@Migration_Relationship_Exercise_HostAddress = http://localhost:5048
+
+GET {{Migration_Relationship_Exercise_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
