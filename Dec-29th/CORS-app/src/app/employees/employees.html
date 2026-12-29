@@ -1,0 +1,15 @@
+<p>employees works!</p>
+<h2>Employees</h2>
+@if (loading()) {
+      <p>Loading employees...</p>
+} 
+@else if (error()) {
+<p>{{ error() }}</p>
+}
+@else {
+    <ul>
+        @for (emp of employees(); track emp.id) {
+          <li><strong>{{ emp.name }}</strong> — {{ emp.role }} ({{ emp.department }})</li>
+        }
+    </ul>
+}
