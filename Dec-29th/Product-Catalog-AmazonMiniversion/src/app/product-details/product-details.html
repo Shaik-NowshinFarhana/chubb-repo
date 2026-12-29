@@ -1,0 +1,22 @@
+<section>
+  <a routerLink="/products">&larr; Back to Products</a>
+
+  <p *ngIf="loading()">Loading product details...</p>
+  <p class="error" *ngIf="errorMessage()">{{ errorMessage() }}</p>
+
+  <div class="details" *ngIf="product() && !loading()">
+    <img [src]="product()!.thumbnail" [alt]="product()!.title" width="320" />
+    <div>
+      <h2>{{ product()!.title }}</h2>
+      <p><strong>Category:</strong> {{ product()!.category }}</p>
+      <p><strong>Price:</strong> {{ product()!.price | currency }}</p>
+      <p><strong>Stock:</strong> {{ product()!.stock }}</p>
+      <p><strong>Description:</strong> {{ product()!.description }}</p>
+
+      <div class="actions">
+        <a [routerLink]="['/products', product()!.id, 'edit']">Edit</a>
+        <button type="button" (click)="onDelete()">Delete</button>
+      </div>
+    </div>
+  </div>
+</section>

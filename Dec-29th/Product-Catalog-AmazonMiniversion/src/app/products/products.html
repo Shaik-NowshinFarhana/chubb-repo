@@ -1,0 +1,22 @@
+<section>
+  <div class="header-row">
+    <h2>Products</h2>
+    <a routerLink="/products/new" class="btn">Add Product</a>
+  </div>
+
+<p class="error" *ngIf="errorMessage()">{{ errorMessage() }}</p>
+<p *ngIf="loading()">Loading products...</p>
+
+<div class="grid" *ngIf="!loading() && products().length > 0">
+  <article class="card" *ngFor="let product of products()">
+    <img [src]="product.thumbnail" [alt]="product.title" width="160" height="120" />
+    <h3>{{ product.title }}</h3>
+    <p class="meta">{{ product.category }} &bull; Stock: {{ product.stock }}</p>
+    <p class="price">{{ product.price | currency }}</p>
+  </article>
+</div>
+
+  <p *ngIf="!loading() && !errorMessage() && products().length === 0">
+    No products found.
+  </p>
+</section>
